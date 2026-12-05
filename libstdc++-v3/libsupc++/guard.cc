@@ -24,6 +24,9 @@
 // Written by Mark Mitchell, CodeSourcery LLC, <mark@codesourcery.com>
 // Thread support written by Jason Merrill, Red Hat Inc. <jason@redhat.com>
 
+#if !defined(__OPTIMIZE__)
+#error guard.cc must be compiled with optimization enabled (-O1 or above)
+#endif
 #include <bits/c++config.h>
 #include <cxxabi.h>
 #include <exception>
